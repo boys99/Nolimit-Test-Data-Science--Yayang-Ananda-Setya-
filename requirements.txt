@@ -1,0 +1,30 @@
+# ╔══════════════════════════════════════════════════════╗
+# ║  RAG Bank Indonesia — Requirements										  ║
+# ║  Python >= 3.9                                       					  ║
+# ╚══════════════════════════════════════════════════════╝
+
+# Deep Learning 
+torch>=2.0.0                    # GPU/CPU inference
+accelerate>=0.26.0              # optimasi loading model HuggingFace
+
+# NLP / Transformers 
+transformers==4.46.3            # pipeline, AutoTokenizer, AutoModelForSeq2SeqLM
+sentence-transformers>=2.6.0    # SentenceTransformer embedding model
+
+#  Vector Search 
+faiss-cpu>=1.7.4                # FAISS IndexFlatIP (ganti faiss-gpu jika pakai GPU)
+
+#  PDF Parsing 
+pymupdf>=1.23.0                 # fitz — PDF parsing + multi-column block sort
+
+#  Streamlit App 
+streamlit>=1.32.0               # web UI
+
+#  Ngrok Tunnel (Colab) 
+pyngrok>=7.0.0                  # expose Streamlit via public URL di Colab
+
+#  Data & Utilities 
+numpy>=1.24.0                   # array operations
+pandas>=2.0.0                   # summary table
+tqdm>=4.66.0                    # progress bar saat embedding
+requests>=2.31.0                # ngrok API calls
